@@ -4,13 +4,16 @@ Primero que nada, en general el valor real de una variable ![x] no lo vamos a co
 
 Si conociésemos el valor real. podríamos calcular los errores como:
 
-**Error Absoluto:** ![E_a] \\
-**Error Relativo:** ![E_r] \\
+**Error Absoluto:** ![E_a] 
+
+**Error Relativo:** ![E_r] 
 
 Lo que vamos a hacer en métodos iterativos es calcular el error usando la estima anterior y la actual:
 
-**Error Absoluto:** ![Ea] \\
-**Error Relativo:** ![Er] \\
+**Error Absoluto:** ![Ea]
+ 
+**Error Relativo:** ![Er] 
+
 
 
 
