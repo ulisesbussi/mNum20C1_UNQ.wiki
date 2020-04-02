@@ -11,4 +11,4 @@ Primero que nada, en general el valor real de una variable x no lo vamos a conoc
 
 
 
-[f1]: https://chart.apis.google.com/chart?cht=tx&chl=\hat{x}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{x}
