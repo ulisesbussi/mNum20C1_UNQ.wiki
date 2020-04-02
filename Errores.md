@@ -25,4 +25,4 @@ Lo que vamos a hacer en métodos iterativos es calcular el error usando la estim
 [E_a]: http://chart.apis.google.com/chart?cht=tx&chl=E_a=|\hat{x}-x|
 [E_r]: http://chart.apis.google.com/chart?cht=tx&chl=E_r=\frac{|\hat{x}-x|}{x}
 [Ea]: http://chart.apis.google.com/chart?cht=tx&chl=E_i=|\hat{x}_i-\hat{x}_{i-1}|
-[Er]: http://chart.apis.google.com/chart?cht=tx&chl=E_r=\abs{\frac{\hat{x}_i-\hat{x}_{i-1}}{\hat{x}_{i-1}}}
+[Er]: http://chart.apis.google.com/chart?cht=tx&chl=E_r=|\frac{\hat{x}_i-\hat{x}_{i-1}}{\hat{x}_{i-1}}|
